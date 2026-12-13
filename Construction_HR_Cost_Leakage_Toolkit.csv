@@ -1,0 +1,12 @@
+Sheet,Field,Value / Instructions
+Cost Calculator,Active workers,Enter number of active workers
+Cost Calculator,Working days per month,Enter average working days
+Cost Calculator,Attendance admin hours per month,Enter monthly hours spent consolidating attendance
+Cost Calculator,Admin cost per hour INR,Enter loaded hourly admin cost
+Cost Calculator,Payroll correction incidents per month,Enter number of corrections
+Cost Calculator,Hours per correction,Enter average time spent per correction
+Cost Calculator,Correction work cost per hour INR,Enter hourly cost
+Cost Calculator,Verified avoidable overtime premium INR,Enter evidenced incremental premium only
+Cost Calculator,Extra absence-cover cost INR,Enter evidenced incremental cover cost only
+Attendance Log,Date / Site / Worker ID / Name / In / Out / OT hours / Supervisor approval,Add one row per worker per day
+Payroll Summary,Worker ID / Days present / Approved OT hours / Rate / Gross inputs / Reviewed by,Use verified records and check applicable statutory requirements before payroll
